@@ -29,7 +29,7 @@ We will merge all the rebases in this branch and after the branch will be merged
 ### Create a new branch from origin (Tchap-ios) element-rebase
 `git checkout origin/develop -b rebase/element-ios-X.X.X`
 
-### Merge the last element-android release in Tchap-ios
+### Merge the last element-ios release in Tchap-ios
 `git merge vX.X.X`
 
 ### Please RESOLVE conflicts or/and FIX build issue then stash to apply them later.
