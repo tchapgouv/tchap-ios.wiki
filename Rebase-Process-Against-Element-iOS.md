@@ -45,7 +45,7 @@ We will merge all the rebases in this branch and after the branch will be merged
 `git merge --continue`
 
 ### Apply your changes and add them
-`git checkout -- stash .`
+`git checkout stash -- .`
 
 `git add .`
 
